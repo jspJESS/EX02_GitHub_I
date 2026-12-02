@@ -39,6 +39,8 @@ Per fer-ho, executarem aquestes ordres:
 
 D'aquesta manera, tindrem la branca `main` actualitzada amb les últimes modificacions que hagin fet els altres membres del grup.
 
+linia modificada per realitzar la tasca de conflictes
+
 # Modificació practica
 
 Aquesta modificacio es per realitzar un canvi en l'arxiu per validar l'activitat.
