@@ -5,7 +5,7 @@
 Completa aquest apartat amb les teves paraules.
 
 ## Ordres per consultar els canvis
-
+Algo
 Explica què mostra cada ordre i afegeix-hi un exemple:
 
 - `git log --oneline`:
