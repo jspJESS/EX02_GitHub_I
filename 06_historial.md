@@ -4,6 +4,8 @@
 
 
 ## Ordres per consultar els canvis
+
+Explica què mostra cada ordre i afegeix-hi un exemple:000000000000
 ..
 Explica què mostra cada ordre i afegeix-hi un exemple:
 
