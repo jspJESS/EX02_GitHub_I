@@ -32,3 +32,14 @@ Escriu què faries per actualitzar la teva branca local `main` amb la versió re
 ```bash
 [Completa aquí]
 ```
+Per fer-ho, executarem aquestes ordres:
+
+    git switch main
+    git pull origin main
+
+- **`git switch main`:** serveix per situar-nos a la branca local `main`.
+- **`git pull origin main`:** descarrega els canvis de la branca `main` del repositori remot i els incorpora a la nostra branca local.
+
+D'aquesta manera, tindrem la branca `main` actualitzada amb les últimes modificacions que hagin fet els altres membres del grup.
+
+Modificat per Xavi: 1234567890

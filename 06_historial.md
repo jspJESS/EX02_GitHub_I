@@ -5,6 +5,8 @@
 
 ## Ordres per consultar els canvis
 
+Explica què mostra cada ordre i afegeix-hi un exemple:000000000000
+..
 Explica què mostra cada ordre i afegeix-hi un exemple:
 
 - `git log --oneline`: Mostra l'historial de commits de manera molt resumida, posant cada commit en una sola línia amb l'identificador curt (hash) i el missatge. És molt útil per veure ràpidament l'ordre dels canvis fets al projecte.
@@ -24,6 +26,8 @@ Escriu o enganxa l'ordre que has fet servir per revisar l'historial de la teva b
 ```bash
 git log --oneline
 ```
+Ñ
+Ñ
 ## Com fer un git clone
 
-per fer un git clone en la terminar has de posar : git clone [URL DEL REPOSITORI]
+per fer un git clone en la terminal has de posar : git clone [URL DEL REPOSITORI]
