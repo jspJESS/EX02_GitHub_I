@@ -28,6 +28,6 @@ git log --oneline
 ```
 Ñ
 Ñ
-## Com fer un git clone
+## Com fer un git clone ñññññññ
 
 per fer un git clone en la terminal has de posar : git clone [URL DEL REPOSITORI]
