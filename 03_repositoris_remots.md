@@ -38,3 +38,5 @@ Per fer-ho, executarem aquestes ordres:
 - **`git pull origin main`:** descarrega els canvis de la branca `main` del repositori remot i els incorpora a la nostra branca local.
 
 D'aquesta manera, tindrem la branca `main` actualitzada amb les últimes modificacions que hagin fet els altres membres del grup.
+
+Modificat per Xavi: 1234567890
