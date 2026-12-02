@@ -8,6 +8,7 @@
 Explica què mostra cada ordre i afegeix-hi un exemple:000000000000
 ..
 Explica què mostra cada ordre i afegeix-hi un exemple: 2
+Explica què mostra cada ordre i afegeix-hi un exemple:0000
 
 - `git log --oneline`: Mostra l'historial de commits de manera molt resumida, posant cada commit en una sola línia amb l'identificador curt (hash) i el missatge. És molt útil per veure ràpidament l'ordre dels canvis fets al projecte.
 - `git show`: Mostra tota la informació detallada d'un commit concret (autor, data, missatge) i exactament quines línies s'han afegit o esborrat en aquell commit.
