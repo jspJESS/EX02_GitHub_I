@@ -5,7 +5,7 @@
 Completa aquest apartat amb les teves paraules.
 
 ## Ordres per consultar els canvis
-
+.
 Explica què mostra cada ordre i afegeix-hi un exemple:
 
 - `git log --oneline`:
@@ -25,3 +25,5 @@ Escriu o enganxa l'ordre que has fet servir per revisar l'historial de la teva b
 ```bash
 [Completa aquí]
 ```
+Ñ
+Ñ
