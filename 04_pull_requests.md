@@ -1,6 +1,6 @@
 # 4. Pull requests
 
-**Responsable:** alumne/a 4
+**Responsable:** Martí Codony Sacristan
 
 Completa aquest apartat amb les teves paraules.
 
@@ -30,6 +30,5 @@ Inclou l'enllaç de la teva pull request de l'examen i explica en dues o tres fr
 - **Enllaç:**
 - **Resum:** 
 He afegit i completat els apartats que m'havien assignat a l'examen. També he revisat el contingut per assegurar-me que la informació és correcta i està ben presentada.
-
 
 .
