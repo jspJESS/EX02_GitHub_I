@@ -27,8 +27,11 @@ L'opció `-u` permet establir una connexió entre la nostra branca local i la br
 
 ## Si una altra persona ja ha actualitzat main
 
-Si un company ha pujat nous canvis a la branca `main` del repositori remot, haurem d'actualitzar la nostra branca local per tenir la versió més recent.
+Escriu què faries per actualitzar la teva branca local `main` amb la versió remota d'`origin`.
 
+```bash
+[Completa aquí]
+```
 Per fer-ho, executarem aquestes ordres:
 
     git switch main
