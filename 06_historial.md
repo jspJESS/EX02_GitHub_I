@@ -7,6 +7,7 @@
 
 Explica què mostra cada ordre i afegeix-hi un exemple:000000000000
 ..
+Explica què mostra cada ordre i afegeix-hi un exemple: 2
 Explica què mostra cada ordre i afegeix-hi un exemple:0000
 
 - `git log --oneline`: Mostra l'historial de commits de manera molt resumida, posant cada commit en una sola línia amb l'identificador curt (hash) i el missatge. És molt útil per veure ràpidament l'ordre dels canvis fets al projecte.
@@ -28,6 +29,6 @@ git log --oneline
 ```
 Ñ
 Ñ
-## Com fer un git clone
+## Com fer un git clone ñññññññ
 
 per fer un git clone en la terminal has de posar : git clone [URL DEL REPOSITORI]
